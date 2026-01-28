@@ -1,0 +1,37 @@
+[project]
+name = "strokereveal"
+description = "A ComfyUI custom node that creates an animated stroke reveal effect, where a brush/pen follows a mask edge to reveal an image with feathered blending and 8 direction support."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+# classifiers = [
+#     # For OS-independent nodes (works on all operating systems)
+#     "Operating System :: OS Independent",
+#
+#     # OR for OS-specific nodes, specify the supported systems:
+#     "Operating System :: Microsoft :: Windows",  # Windows specific
+#     "Operating System :: POSIX :: Linux",  # Linux specific
+#     "Operating System :: MacOS",  # macOS specific
+#
+#     # GPU Accelerator support. Pick the ones that are supported by your extension.
+#     "Environment :: GPU :: NVIDIA CUDA",    # NVIDIA CUDA support
+#     "Environment :: GPU :: AMD ROCm",       # AMD ROCm support
+#     "Environment :: GPU :: Intel Arc",      # Intel Arc support
+#     "Environment :: NPU :: Huawei Ascend",  # Huawei Ascend support
+#     "Environment :: GPU :: Apple Metal",    # Apple Metal support
+# ]
+
+dependencies = ["numpy", "opencv-python", "scipy", "Pillow", "torch"]
+
+[project.urls]
+Repository = "https://github.com/licanhua/ComfyUI-StrokeReveal"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/licanhua/ComfyUI-StrokeReveal/wiki"
+"Bug Tracker" = "https://github.com/licanhua/ComfyUI-StrokeReveal/issues"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "ComfyUI-StrokeReveal"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=1.0.0"  # ComfyUI version compatibility
+
